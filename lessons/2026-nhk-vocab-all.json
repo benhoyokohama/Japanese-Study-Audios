@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "word_id": "N1-1",
+    "start": 0.2,
+    "end": 16.59,
+    "jp": "【N1-1】 <ruby>開発<rt>かいはつ</rt></ruby> ⓪ [名・他動3] 开发，研制\n△アメリカのAI<ruby>開発企業<rt>かいはつきぎょう</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しいモデルを<ruby>発表<rt>はっぴょう</rt></ruby>した。/ 美国的 AI 开发企业发布了新模型。",
+    "cn": ""
+  },
+  {
+    "id": 2,
+    "word_id": "N1-2",
+    "start": 16.59,
+    "end": 29.97,
+    "jp": "【N1-2】 <ruby>企業<rt>きぎょう</rt></ruby> ① [名] 企业，公司\n△<ruby>大手<rt>おおて</rt></ruby>テクノロジー<ruby>企業<rt>きぎょう</rt></ruby>と<ruby>提携<rt>ていけい</rt></ruby>する。/ 与大型科技企业合作。",
+    "cn": ""
+  },
+  {
+    "id": 3,
+    "word_id": "N1-3",
+    "start": 29.97,
+    "end": 48.69,
+    "jp": "【N1-3】 <ruby>上場<rt>じょうじょう</rt></ruby> ⓪ [名・自他動3] （股票）上市，挂牌交易\n△アンソロピックは19<ruby>日<rt>にち</rt></ruby>にナスダック<ruby>市場<rt>しじょう</rt></ruby>に<ruby>上場<rt>じょうじょう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。/ Anthropic 预计将于 19 日在纳斯达克市场上市。",
+    "cn": ""
+  },
+  {
+    "id": 4,
+    "word_id": "N1-4",
+    "start": 48.69,
+    "end": 64.77,
+    "jp": "【N1-4】 <ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す ③ [他動1] 出售，发售，发行\n△<ruby>上場<rt>じょうじょう</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す<ruby>株式<rt>かぶしき</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす。/ 增加上市时公开发售的股票数量。",
+    "cn": ""
+  },
+  {
+    "id": 5,
+    "word_id": "N1-5",
+    "start": 64.77,
+    "end": 80.5,
+    "jp": "【N1-5】 <ruby>株式<rt>かぶしき</rt></ruby> ⓪ [名] 股份，股票\n△<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す<ruby>株式数<rt>かぶしきすう</rt></ruby>を9<ruby>億<rt>おく</rt></ruby>8000<ruby>万<rt>まん</rt></ruby><ruby>株<rt>かぶ</rt></ruby>とする。/ 将发售的股票数量定为 9.8 亿股。",
+    "cn": ""
+  },
+  {
+    "id": 6,
+    "word_id": "N1-6",
+    "start": 80.5,
+    "end": 97.97,
+    "jp": "【N1-6】 <ruby>公開価格<rt>こうかいかかく</rt></ruby> ⑤ [名] 发行价，公开价格\n△<ruby>一株<rt>ひとかぶ</rt></ruby>あたりの<ruby>公開価格<rt>こうかいかかく</rt></ruby>を83ドルに<ruby>設定<rt>せってい</rt></ruby>した。/ 将每股发行价设定为 83 美元。",
+    "cn": ""
+  },
+  {
+    "id": 7,
+    "word_id": "N1-7",
+    "start": 97.97,
+    "end": 114.92,
+    "jp": "【N1-7】 <ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げる ④ [他動2] 提高，上调（价格等）\n△<ruby>株式<rt>かぶしき</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすとともに、<ruby>公開価格<rt>こうかいかかく</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げる。/ 在增加股票数量的同时，上调发行价格。",
+    "cn": ""
+  },
+  {
+    "id": 8,
+    "word_id": "N1-8",
+    "start": 114.92,
+    "end": 132.76,
+    "jp": "【N1-8】 <ruby>調達<rt>ちょうたつ</rt></ruby> ⓪ [名・他動3] 筹措（资金），筹集，采购\n△<ruby>調達額<rt>ちょうたつがく</rt></ruby>は<ruby>日本円<rt>にほんえん</rt></ruby>にしておよそ13<ruby>兆<rt>ちょう</rt></ruby><ruby>円<rt>えん</rt></ruby>にのぼる。/ 融资额折合日元高达约 13 万亿日元。",
+    "cn": ""
+  },
+  {
+    "id": 9,
+    "word_id": "N1-9",
+    "start": 132.76,
+    "end": 150.04,
+    "jp": "【N1-9】 <ruby>上<rt>のぼ</rt></ruby>る ⓪ [自動1] 达到（很大数量或金额）\n△<ruby>増資<rt>ぞうし</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせるとおよそ17<ruby>兆<rt>ちょう</rt></ruby><ruby>円<rt>えん</rt></ruby>にのぼることになります。/ 加上增资部分，总额将达到约 17 万亿日元。",
+    "cn": ""
+  },
+  {
+    "id": 10,
+    "word_id": "N1-10",
+    "start": 150.04,
+    "end": 165.57,
+    "jp": "【N1-10】 <ruby>手<rt>て</rt></ruby>がける ③ [他動2] 从事，经手，经营\n△<ruby>宇宙開発<rt>うちゅうかいはつ</rt></ruby>やAI<ruby>事業<rt>じぎょう</rt></ruby>などを<ruby>手<rt>て</rt></ruby>がける。/ 从事航天开发及 AI 业务等。",
+    "cn": ""
+  },
+  {
+    "id": 11,
+    "word_id": "N1-11",
+    "start": 165.57,
+    "end": 182.73,
+    "jp": "【N1-11】 <ruby>匹敵<rt>ひってき</rt></ruby> ⓪ [名・自動3] 匹敌，比得上，不相上下\n△<ruby>今年<rt>ことし</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>に<ruby>上場<rt>じょうじょう</rt></ruby>した<ruby>際<rt>さい</rt></ruby>の<ruby>調達額<rt>ちょうたつがく</rt></ruby>に<ruby>匹敵<rt>ひってき</rt></ruby>する。/ 与今年 6 月上市时的融资额相当。",
+    "cn": ""
+  },
+  {
+    "id": 12,
+    "word_id": "N1-12",
+    "start": 182.73,
+    "end": 199.23,
+    "jp": "【N1-12】 <ruby>規模<rt>きぼ</rt></ruby> ① [名] 规模\n△<ruby>新規上場<rt>しんきじょうじょう</rt></ruby>による<ruby>調達額<rt>ちょうたつがく</rt></ruby>では<ruby>過去最大規模<rt>かこさいだいきぼ</rt></ruby>になります。/ 在新股上市融资额中创下历史最大规模。",
+    "cn": ""
+  },
+  {
+    "id": 13,
+    "word_id": "N1-13",
+    "start": 199.23,
+    "end": 215.72,
+    "jp": "【N1-13】 <ruby>設定<rt>せってい</rt></ruby> ⓪ [名・他動3] 设定，制定\n△<ruby>公開価格<rt>こうかいかかく</rt></ruby>を83ドルに<ruby>設定<rt>せってい</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。/ 宣布将发行价设定为 83 美元。",
+    "cn": ""
+  },
+  {
+    "id": 14,
+    "word_id": "N1-14",
+    "start": 215.72,
+    "end": 231.94,
+    "jp": "【N1-14】 <ruby>新規<rt>しんき</rt></ruby> ① [名・ナ形] 新，首次，新近\n△<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>新規上場<rt>しんきじょうじょう</rt></ruby>による<ruby>資金調達<rt>しきんちょうたつ</rt></ruby> / 企业通过首次公开募股进行的资金筹集",
+    "cn": ""
+  },
+  {
+    "id": 15,
+    "word_id": "N1-15",
+    "start": 231.94,
+    "end": 246.8,
+    "jp": "【N1-15】 <ruby>大手<rt>おおて</rt></ruby> ⓪ [名] 大企业，大型公司，巨头\n△<ruby>大手<rt>おおて</rt></ruby>テクノロジー<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>出資<rt>しゅっし</rt></ruby>する。/ 大型科技巨头进行出资。",
+    "cn": ""
+  },
+  {
+    "id": 16,
+    "word_id": "N1-16",
+    "start": 246.8,
+    "end": 263.44,
+    "jp": "【N1-16】 <ruby>引き受け先<rt>ひきうけさき</rt></ruby> ⓪ [名] 承接方，认购方\n△<ruby>大手企業<rt>おおてきぎょう</rt></ruby>などを<ruby>引<rt>ひ</rt></ruby>き<ruby>受<rt>う</rt></ruby>け<ruby>先<rt>さき</rt></ruby>とした<ruby>増資<rt>ぞうし</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う。/ 进行以大型企业等为认购方的增资。",
+    "cn": ""
+  },
+  {
+    "id": 17,
+    "word_id": "N1-17",
+    "start": 263.44,
+    "end": 277.6,
+    "jp": "【N1-17】 <ruby>増資<rt>ぞうし</rt></ruby> ⓪ [名・自他動3] 增资，增加资本\n△<ruby>増資<rt>ぞうし</rt></ruby>による<ruby>調達額<rt>ちょうたつがく</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせる。/ 加上通过增资筹集到的金额。",
+    "cn": ""
+  },
+  {
+    "id": 18,
+    "word_id": "N1-18",
+    "start": 277.6,
+    "end": 293.33,
+    "jp": "【N1-18】 <ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby> ⑤ [名] 中期选举\n△アメリカでは<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。/ 美国在本月举行了中期选举。",
+    "cn": ""
+  },
+  {
+    "id": 19,
+    "word_id": "N1-19",
+    "start": 293.33,
+    "end": 310.2,
+    "jp": "【N1-19】 <ruby>大勝<rt>たいしょう</rt></ruby> ⓪ [名・自動3] 大胜，压倒性胜利\n△<ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby>で<ruby>民主党<rt>みんしゅとう</rt></ruby>が<ruby>大勝<rt>たいしょう</rt></ruby>したことを<ruby>受<rt>う</rt></ruby>けた。/ 受民主党在中期选举中大获全胜的影响。",
+    "cn": ""
+  },
+  {
+    "id": 20,
+    "word_id": "N1-20",
+    "start": 310.2,
+    "end": 325.83,
+    "jp": "【N1-20】 <ruby>規制<rt>きせい</rt></ruby> ⓪ [名・他動3] 限制，管制，规制\n△AIやデータセンターへの<ruby>規制<rt>きせい</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まる。/ 针对 AI 与数据中心的监管力度加强。",
+    "cn": ""
+  },
+  {
+    "id": 21,
+    "word_id": "N1-21",
+    "start": 325.83,
+    "end": 341.82,
+    "jp": "【N1-21】 <ruby>警戒感<rt>けいかいかん</rt></ruby> ③ [名] 警惕感，戒备感\n△<ruby>規制<rt>きせい</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まることへの<ruby>警戒感<rt>けいかいかん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。/ 对监管收紧的警惕感正在上升。",
+    "cn": ""
+  },
+  {
+    "id": 22,
+    "word_id": "N1-22",
+    "start": 341.82,
+    "end": 357.59,
+    "jp": "【N1-22】 <ruby>安全性<rt>あんぜんせい</rt></ruby> ⓪ [名] 安全性\n△AIの<ruby>安全性<rt>あんぜんせい</rt></ruby>をめぐる<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いている。/ 围绕 AI 安全性的讨论仍在持续。",
+    "cn": ""
+  },
+  {
+    "id": 23,
+    "word_id": "N1-23",
+    "start": 357.59,
+    "end": 373.48,
+    "jp": "【N1-23】 <ruby>懸念<rt>けねん</rt></ruby> ① [名・他動3] 担忧，顾虑，挂念\n△AIの<ruby>安全性<rt>あんぜんせい</rt></ruby>をめぐる<ruby>懸念<rt>けねん</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>まっています。/ 围绕 AI 安全性的担忧也日益加剧。",
+    "cn": ""
+  },
+  {
+    "id": 24,
+    "word_id": "N1-24",
+    "start": 373.48,
+    "end": 389.73,
+    "jp": "【N1-24】 <ruby>募集<rt>ぼしゅう</rt></ruby> ⓪ [名・他動3] 募集，招募，认购\n△<ruby>株式<rt>かぶしき</rt></ruby>には<ruby>募集<rt>ぼしゅう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>上回<rt>うわまわ</rt></ruby>る<ruby>注文<rt>ちゅうもん</rt></ruby>があった。/ 股票获得了远超募集额度的认购订单。",
+    "cn": ""
+  },
+  {
+    "id": 25,
+    "word_id": "N1-25",
+    "start": 389.73,
+    "end": 404.71,
+    "jp": "【N1-25】 <ruby>上回<rt>うわまわ</rt></ruby>る ④ [他動1] 超过，超出，高于\n△<ruby>予想<rt>よそう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>上回<rt>うわまわ</rt></ruby>る<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まった。/ 汇集了远超预期的订单。",
+    "cn": ""
+  },
+  {
+    "id": 26,
+    "word_id": "N1-26",
+    "start": 404.71,
+    "end": 419.07,
+    "jp": "【N1-26】 <ruby>需要<rt>じゅよう</rt></ruby> ⓪ [名] 需求\n△<ruby>投資家<rt>とうしか</rt></ruby>からの<ruby>強<rt>つよ</rt></ruby>い<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>された。/ 展现出了来自投资者的强劲需求。",
+    "cn": ""
+  },
+  {
+    "id": 27,
+    "word_id": "N2-1",
+    "start": 419.07,
+    "end": 434.74,
+    "jp": "【N2-1】 <ruby>対象<rt>たいしょう</rt></ruby> ⓪ [名] 对象，目标\n△コメを<ruby>対象<rt>たいしょう</rt></ruby>とした<ruby>来年度<rt>らいねんど</rt></ruby>の<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>す。/ 重新调整以大米为对象的明年度补贴。",
+    "cn": ""
+  },
+  {
+    "id": 28,
+    "word_id": "N2-2",
+    "start": 434.74,
+    "end": 449.84,
+    "jp": "【N2-2】 <ruby>来年度<rt>らいねんど</rt></ruby> ③ [名] 下年度，明年度\n△<ruby>来年度<rt>らいねんど</rt></ruby>からの<ruby>新<rt>あたら</rt></ruby>しい<ruby>予算案<rt>よさんあん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>した。/ 提出了明年度起的新预算方案。",
+    "cn": ""
+  },
+  {
+    "id": 29,
+    "word_id": "N2-3",
+    "start": 449.84,
+    "end": 463.67,
+    "jp": "【N2-3】 <ruby>補助金<rt>ほじょきん</rt></ruby> ② [名] 补贴，补助金\n△<ruby>農家<rt>のうか</rt></ruby>に<ruby>手厚<rt>てあつ</rt></ruby>い<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>支給<rt>しきゅう</rt></ruby>する。/ 向农户发放优厚的补贴。",
+    "cn": ""
+  },
+  {
+    "id": 30,
+    "word_id": "N2-4",
+    "start": 463.67,
+    "end": 477.55,
+    "jp": "【N2-4】 <ruby>主食用<rt>しゅしょくよう</rt></ruby> ⓪ [名] 主食用\n△<ruby>主食用<rt>しゅしょくよう</rt></ruby>のコメの<ruby>生産<rt>せいさん</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>える。/ 控制主食用大米的生产。",
+    "cn": ""
+  },
+  {
+    "id": 31,
+    "word_id": "N2-5",
+    "start": 477.55,
+    "end": 493.99,
+    "jp": "【N2-5】 <ruby>条件付<rt>じょうけんつ</rt></ruby>き ⓪ [名] 附带条件\n△<ruby>主食用以外<rt>しゅしょくよういがい</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>条件付<rt>じょうけんつ</rt></ruby>きで<ruby>増額<rt>ぞうがく</rt></ruby>する。/ 对非主食用米的一部分进行有条件增额。",
+    "cn": ""
+  },
+  {
+    "id": 32,
+    "word_id": "N2-6",
+    "start": 493.99,
+    "end": 511.37,
+    "jp": "【N2-6】 <ruby>増額<rt>ぞうがく</rt></ruby> ⓪ [名・自他動3] 增加金额，提高额度\n△<ruby>主食用以外<rt>しゅしょくよういがい</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>でこれまでより<ruby>増額<rt>ぞうがく</rt></ruby>となります。/ 在部分非主食用领域将比以往提高补贴额度。",
+    "cn": ""
+  },
+  {
+    "id": 33,
+    "word_id": "N2-7",
+    "start": 511.37,
+    "end": 526.9,
+    "jp": "【N2-7】 <ruby>盛<rt>も</rt></ruby>り<ruby>込<rt>こ</rt></ruby>む ③ [他動1] 纳入，写入，包含进（方案等）\n△<ruby>増額<rt>ぞうがく</rt></ruby>することなどを<ruby>盛<rt>も</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んだ<ruby>案<rt>あん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>した。/ 提交了包含提高额度等内容的方案。",
+    "cn": ""
+  },
+  {
+    "id": 34,
+    "word_id": "N2-8",
+    "start": 526.9,
+    "end": 543.87,
+    "jp": "【N2-8】 <ruby>会合<rt>かいごう</rt></ruby> ⓪ [名・自動3] 会议，集会，会合\n△<ruby>今日午後開<rt>きょうごごひら</rt></ruby>かれた<ruby>自民党<rt>じみんとう</rt></ruby>の<ruby>農林関係<rt>のうりんかんけい</rt></ruby>の<ruby>会合<rt>かいごう</rt></ruby> / 今天下午召开的自民党农林相关会议",
+    "cn": ""
+  },
+  {
+    "id": 35,
+    "word_id": "N2-9",
+    "start": 543.87,
+    "end": 561.66,
+    "jp": "【N2-9】 <ruby>了承<rt>りょうしょう</rt></ruby> ⓪ [名・他動3] 同意，认可，批准\n△<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>した<ruby>案<rt>あん</rt></ruby>が<ruby>会合<rt>かいごう</rt></ruby>で<ruby>了承<rt>りょうしょう</rt></ruby>されました。/ 农林水产省提出的方案在会议上获得了通过。",
+    "cn": ""
+  },
+  {
+    "id": 36,
+    "word_id": "N2-10",
+    "start": 561.66,
+    "end": 576.45,
+    "jp": "【N2-10】 <ruby>生産性<rt>せいさんせい</rt></ruby> ⓪ [名] 生产率，生产力\n△<ruby>生産性<rt>せいさんせい</rt></ruby>の<ruby>向上<rt>こうじょう</rt></ruby>を<ruby>条件<rt>じょうけん</rt></ruby>にする。/ 将提高生产率作为条件。",
+    "cn": ""
+  },
+  {
+    "id": 37,
+    "word_id": "N2-11",
+    "start": 576.45,
+    "end": 592.65,
+    "jp": "【N2-11】 <ruby>抑<rt>おさ</rt></ruby>える ③ [他動2] 抑制，控制，压低\n△<ruby>主食用<rt>しゅしょくよう</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>えるこれまでの<ruby>役割<rt>やくわり</rt></ruby> / 迄今为止抑制主食用米生产的职责",
+    "cn": ""
+  },
+  {
+    "id": 38,
+    "word_id": "N2-12",
+    "start": 592.65,
+    "end": 608.35,
+    "jp": "【N2-12】 <ruby>見直<rt>みなお</rt></ruby>す ⓪ [他動1] 重新审视，修改，调整\n△これまでの<ruby>補助金<rt>ほじょきん</rt></ruby>の<ruby>役割<rt>やくわり</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>す。/ 重新审视以往补贴制度的作用。",
+    "cn": ""
+  },
+  {
+    "id": 39,
+    "word_id": "N2-13",
+    "start": 608.35,
+    "end": 623.62,
+    "jp": "【N2-13】 <ruby>狙<rt>ねら</rt></ruby>い ⓪ [名] 目的，意图，目标\n△<ruby>補助金<rt>ほじょきん</rt></ruby>の<ruby>役割<rt>やくわり</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>す<ruby>狙<rt>ねら</rt></ruby>いがあります。/ 目的在于重新调整补贴制度的职能。",
+    "cn": ""
+  },
+  {
+    "id": 40,
+    "word_id": "N2-14",
+    "start": 623.62,
+    "end": 641.0,
+    "jp": "【N2-14】 <ruby>全体像<rt>ぜんたいぞう</rt></ruby> ③ [名] 整体面貌，全貌，总体方案\n△<ruby>来年度<rt>らいねんど</rt></ruby>からの<ruby>補助金<rt>ほじょきん</rt></ruby>の<ruby>全体像<rt>ぜんたいぞう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しました。/ 展示了明年度起补贴制度的总体方案。",
+    "cn": ""
+  },
+  {
+    "id": 41,
+    "word_id": "N2-15",
+    "start": 641.0,
+    "end": 658.35,
+    "jp": "【N2-15】 <ruby>収穫量<rt>しゅうかくりょう</rt></ruby> ③ [名] 收获量，产量\n△<ruby>面積<rt>めんせき</rt></ruby>あたりの<ruby>収穫量<rt>しゅうかくりょう</rt></ruby>が<ruby>地域<rt>ちいき</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>だった<ruby>場合<rt>ばあい</rt></ruby> / 当单位面积产量达到地区平均水平时",
+    "cn": ""
+  },
+  {
+    "id": 42,
+    "word_id": "N2-16",
+    "start": 658.35,
+    "end": 675.18,
+    "jp": "【N2-16】 <ruby>家畜<rt>かちく</rt></ruby> ① [名] 家畜，牲畜\n△<ruby>家畜<rt>かちく</rt></ruby>のえさや<ruby>米粉用<rt>こめこよう</rt></ruby>が<ruby>最大<rt>さいだい</rt></ruby>9<ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>となる。/ 牲畜饲料用米与米粉用米补贴最高可达 9 万日元。",
+    "cn": ""
+  },
+  {
+    "id": 43,
+    "word_id": "N2-17",
+    "start": 675.18,
+    "end": 689.53,
+    "jp": "【N2-17】 <ruby>作付<rt>さくづ</rt></ruby>け ⓪ [名・自他動3] 种植，耕种（农作物）\n△より<ruby>多<rt>おお</rt></ruby>くとれる<ruby>品種<rt>ひんしゅ</rt></ruby>の<ruby>作付<rt>さくづ</rt></ruby>けに<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>む。/ 致力于种植产量更高的品种。",
+    "cn": ""
+  },
+  {
+    "id": 44,
+    "word_id": "N2-18",
+    "start": 689.53,
+    "end": 705.35,
+    "jp": "【N2-18】 <ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>む ③ [自動1] 致力于，努力从事，着手处理\n△<ruby>生産性<rt>せいさんせい</rt></ruby>の<ruby>向上<rt>こうじょう</rt></ruby>に<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>む。/ 积极致力于提高生产率。",
+    "cn": ""
+  },
+  {
+    "id": 45,
+    "word_id": "N2-19",
+    "start": 705.35,
+    "end": 721.34,
+    "jp": "【N2-19】 <ruby>効率的<rt>こうりつてき</rt></ruby> ⓪ [ナ形] 高效的，有效率的\n△<ruby>効率的<rt>こうりつてき</rt></ruby>に<ruby>肥料<rt>ひりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことなどを<ruby>条件<rt>じょうけん</rt></ruby>とする。/ 将高效使用肥料等作为条件。",
+    "cn": ""
+  },
+  {
+    "id": 46,
+    "word_id": "N2-20",
+    "start": 721.34,
+    "end": 735.72,
+    "jp": "【N2-20】 <ruby>肥料<rt>ひりょう</rt></ruby> ① [名] 肥料，化肥\n△<ruby>畑<rt>はたけ</rt></ruby>に<ruby>肥料<rt>ひりょう</rt></ruby>をまいて<ruby>作物<rt>さくもつ</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てる。/ 在田地里施肥培育农作物。",
+    "cn": ""
+  },
+  {
+    "id": 47,
+    "word_id": "N2-21",
+    "start": 735.72,
+    "end": 752.88,
+    "jp": "【N2-21】 <ruby>促<rt>うなが</rt></ruby>す ③ [他動1] 促进，推动，敦促\n△<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>設<rt>もう</rt></ruby>けて<ruby>生産性<rt>せいさんせい</rt></ruby>の<ruby>向上<rt>こうじょう</rt></ruby>を<ruby>促<rt>うなが</rt></ruby>すことにしています。/ 设定条件以促进生产率的提升。",
+    "cn": ""
+  },
+  {
+    "id": 48,
+    "word_id": "N2-22",
+    "start": 752.88,
+    "end": 768.39,
+    "jp": "【N2-22】 <ruby>相次<rt>あいつ</rt></ruby>ぐ ③ [自動1] 接连不断，相继发生\n△<ruby>出席者<rt>しゅっせきしゃ</rt></ruby>から<ruby>案<rt>あん</rt></ruby>を<ruby>評価<rt>ひょうか</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>いだ。/ 与会者纷纷发声肯定该方案。",
+    "cn": ""
+  },
+  {
+    "id": 49,
+    "word_id": "N2-23",
+    "start": 768.39,
+    "end": 783.8,
+    "jp": "【N2-23】 <ruby>過剰<rt>かじょう</rt></ruby> ⓪ [名・ナ形] 过剩，过多\n△<ruby>主食用<rt>しゅしょくよう</rt></ruby>のコメが<ruby>過剰<rt>かじょう</rt></ruby>になるのを<ruby>避<rt>さ</rt></ruby>けようとする。/ 试图避免主食用大米出现产能过剩。",
+    "cn": ""
+  },
+  {
+    "id": 50,
+    "word_id": "N2-24",
+    "start": 783.8,
+    "end": 800.61,
+    "jp": "【N2-24】 <ruby>手厚<rt>てあつ</rt></ruby>い ③ [イ形] 优厚的，丰厚的；周到的\n△それ<ruby>以外<rt>いがい</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して<ruby>手厚<rt>てあつ</rt></ruby>い<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>支給<rt>しきゅう</rt></ruby>してきた。/ 一直对其他用途发放优厚的补贴。",
+    "cn": ""
+  },
+  {
+    "id": 51,
+    "word_id": "N2-25",
+    "start": 800.61,
+    "end": 816.16,
+    "jp": "【N2-25】 <ruby>支給<rt>しきゅう</rt></ruby> ⓪ [名・他動3] 发放，发给，供给\n△<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>満<rt>み</rt></ruby>たした<ruby>農家<rt>のうか</rt></ruby>に<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>支給<rt>しきゅう</rt></ruby>する。/ 向符合条件的农户发放补贴。",
+    "cn": ""
+  },
+  {
+    "id": 52,
+    "word_id": "N2-26",
+    "start": 816.16,
+    "end": 832.01,
+    "jp": "【N2-26】 <ruby>誘導<rt>ゆうどう</rt></ruby> ⓪ [名・他動3] 引导，诱导\n△<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>支給<rt>しきゅう</rt></ruby>して<ruby>作付<rt>さくづ</rt></ruby>けを<ruby>誘導<rt>ゆうどう</rt></ruby>してきました。/ 通过发放补贴引导农户转作其他作物。",
+    "cn": ""
+  },
+  {
+    "id": 53,
+    "word_id": "N3-1",
+    "start": 832.01,
+    "end": 850.51,
+    "jp": "【N3-1】 <ruby>演習場<rt>えんしゅうじょう</rt></ruby> ⓪ [名] 演习场，训练场\n△<ruby>大分県<rt>おおいたけん</rt></ruby>にある<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>の<ruby>演習場<rt>えんしゅうじょう</rt></ruby>で<ruby>訓練<rt>くんれん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う。/ 在位于大分县的陆上自卫队演习场进行训练。",
+    "cn": ""
+  },
+  {
+    "id": 54,
+    "word_id": "N3-2",
+    "start": 850.51,
+    "end": 866.36,
+    "jp": "【N3-2】 <ruby>射撃<rt>しゃげき</rt></ruby> ⓪ [名・他動3] 射击\n△<ruby>射撃訓練中<rt>しゃげきくんれんちゅう</rt></ruby>の<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた。/ 正在进行射击训练的坦克内部发生了事故。",
+    "cn": ""
+  },
+  {
+    "id": 55,
+    "word_id": "N3-3",
+    "start": 866.36,
+    "end": 880.06,
+    "jp": "【N3-3】 <ruby>砲弾<rt>ほうだん</rt></ruby> ⓪ [名] 炮弹\n△<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>破裂<rt>はれつ</rt></ruby>した。/ 炮弹在坦克内部发生了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 56,
+    "word_id": "N3-4",
+    "start": 880.06,
+    "end": 895.91,
+    "jp": "【N3-4】 <ruby>破裂<rt>はれつ</rt></ruby> ⓪ [名・自動3] 破裂，爆裂，炸裂\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>して<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>破裂<rt>はれつ</rt></ruby>した。/ 接触到高温异物后导致炮弹破裂。",
+    "cn": ""
+  },
+  {
+    "id": 57,
+    "word_id": "N3-5",
+    "start": 895.91,
+    "end": 912.59,
+    "jp": "【N3-5】 <ruby>所属<rt>しょぞく</rt></ruby> ⓪ [名・自動3] 所属，归属\n△<ruby>西部方面戦車隊<rt>せいぶほうめんせんしゃたい</rt></ruby>の<ruby>所属<rt>しょぞく</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていた。/ 隶属于西部方面坦克队的队员当时正在车内。",
+    "cn": ""
+  },
+  {
+    "id": 58,
+    "word_id": "N3-6",
+    "start": 912.59,
+    "end": 930.02,
+    "jp": "【N3-6】 <ruby>幕僚長<rt>ばくりょうちょう</rt></ruby> ③ [名] 幕僚长（自卫队最高军事长官）\n△<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>トップの<ruby>陸上幕僚長<rt>りくじょうばくりょうちょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>した。/ 陆上自卫队最高长官陆上幕僚长进行了通报。",
+    "cn": ""
+  },
+  {
+    "id": 59,
+    "word_id": "N3-7",
+    "start": 930.02,
+    "end": 946.29,
+    "jp": "【N3-7】 <ruby>公表<rt>こうひょう</rt></ruby> ⓪ [名・他動3] 公布，公开发表\n△<ruby>事故<rt>じこ</rt></ruby>について<ruby>今日<rt>きょう</rt></ruby>、<ruby>調査結果<rt>ちょうさけっか</rt></ruby>を<ruby>公表<rt>こうひょう</rt></ruby>しました。/ 今天公布了关于此次事故的调查结果。",
+    "cn": ""
+  },
+  {
+    "id": 60,
+    "word_id": "N3-8",
+    "start": 946.29,
+    "end": 960.96,
+    "jp": "【N3-8】 <ruby>装填<rt>そうてん</rt></ruby> ⓪ [名・他動3] 装填（子弹、炮弹等）\n△この<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>砲弾<rt>ほうだん</rt></ruby>は<ruby>自動<rt>じどう</rt></ruby>で<ruby>装填<rt>そうてん</rt></ruby>される。/ 这种坦克的炮弹是自动装填的。",
+    "cn": ""
+  },
+  {
+    "id": 61,
+    "word_id": "N3-9",
+    "start": 960.96,
+    "end": 976.37,
+    "jp": "【N3-9】 <ruby>仕組<rt>しく</rt></ruby>み ⓪ [名] 构造，机制，原理\n△<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>自動<rt>じどう</rt></ruby>で<ruby>装填<rt>そうてん</rt></ruby>される<ruby>仕組<rt>しく</rt></ruby>みになっている。/ 采用炮弹自动装填的构造机制。",
+    "cn": ""
+  },
+  {
+    "id": 62,
+    "word_id": "N3-10",
+    "start": 976.37,
+    "end": 992.05,
+    "jp": "【N3-10】 <ruby>異常<rt>いじょう</rt></ruby> ⓪ [名・ナ形] 异常，反常\n△<ruby>当時<rt>とうじ</rt></ruby>、3<ruby>発目<rt>ぱつめ</rt></ruby>まで<ruby>異常<rt>いじょう</rt></ruby>なく<ruby>射撃<rt>しゃげき</rt></ruby>しました。/ 当时直到第 3 发都毫无异常地完成了射击。",
+    "cn": ""
+  },
+  {
+    "id": 63,
+    "word_id": "N3-11",
+    "start": 992.05,
+    "end": 1008.8,
+    "jp": "【N3-11】 <ruby>装着<rt>そうちゃく</rt></ruby> ⓪ [名・他動3] 安装，装配，佩戴\n△3<ruby>発目<rt>ぱつめ</rt></ruby>の<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>装着<rt>そうちゃく</rt></ruby>されていたゴム<ruby>製<rt>せい</rt></ruby>の<ruby>部品<rt>ぶひん</rt></ruby> / 安装在第 3 发炮弹上的橡胶制零件",
+    "cn": ""
+  },
+  {
+    "id": 64,
+    "word_id": "N3-12",
+    "start": 1008.8,
+    "end": 1025.18,
+    "jp": "【N3-12】 <ruby>異物<rt>いぶつ</rt></ruby> ① [名] 异物，杂质\n△<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>装填<rt>そうてん</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>異物<rt>いぶつ</rt></ruby>として<ruby>残<rt>のこ</rt></ruby>った。/ 零件的一部分作为异物残留在装填部位。",
+    "cn": ""
+  },
+  {
+    "id": 65,
+    "word_id": "N3-13",
+    "start": 1025.18,
+    "end": 1041.31,
+    "jp": "【N3-13】 <ruby>高温<rt>こうおん</rt></ruby> ⓪ [名] 高温\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>次<rt>つぎ</rt></ruby>に<ruby>装填<rt>そうてん</rt></ruby>された<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>した。/ 高温异物接触到了随后装填进去的炮弹。",
+    "cn": ""
+  },
+  {
+    "id": 66,
+    "word_id": "N3-14",
+    "start": 1041.31,
+    "end": 1057.34,
+    "jp": "【N3-14】 <ruby>塗装<rt>とそう</rt></ruby> ⓪ [名・他動3] 涂装，喷漆，涂层\n△4<ruby>発目<rt>はつめ</rt></ruby>の<ruby>塗装<rt>とそう</rt></ruby>が<ruby>剥<rt>は</rt></ruby>がれた<ruby>部分<rt>ぶぶん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>した。/ 接触到了第 4 发炮弹涂层剥落的部分。",
+    "cn": ""
+  },
+  {
+    "id": 67,
+    "word_id": "N3-15",
+    "start": 1057.34,
+    "end": 1070.16,
+    "jp": "【N3-15】 <ruby>剥<rt>は</rt></ruby>がれる ③ [自動2] 剥落，脱落，掉皮\n△<ruby>表面<rt>ひょうめん</rt></ruby>の<ruby>塗装<rt>とそう</rt></ruby>が<ruby>剥<rt>は</rt></ruby>がれる。/ 表面的涂层剥落。",
+    "cn": ""
+  },
+  {
+    "id": 68,
+    "word_id": "N3-16",
+    "start": 1070.16,
+    "end": 1085.65,
+    "jp": "【N3-16】 <ruby>接触<rt>せっしょく</rt></ruby> ⓪ [名・自他動3] 接触，触碰\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>して<ruby>破裂<rt>はれつ</rt></ruby>した。/ 高温异物接触炮弹后引发了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 69,
+    "word_id": "N3-17",
+    "start": 1085.65,
+    "end": 1101.22,
+    "jp": "【N3-17】 ずれる ⓪ [自動2] 偏离，错位，移位\n△<ruby>異物<rt>いぶつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>砲弾<rt>ほうだん</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>がずれた。/ 受异物影响，炮弹的位置发生了偏移。",
+    "cn": ""
+  },
+  {
+    "id": 70,
+    "word_id": "N3-18",
+    "start": 1101.22,
+    "end": 1115.82,
+    "jp": "【N3-18】 <ruby>閉鎖<rt>へいさ</rt></ruby> ⓪ [名・自他動3] 关闭，封闭，闭锁\n△<ruby>装填場所<rt>そうてんばしょ</rt></ruby>の<ruby>閉鎖<rt>へいさ</rt></ruby>が<ruby>不完全<rt>ふかんぜん</rt></ruby>となった。/ 导致装填部位的闭锁不完全。",
+    "cn": ""
+  },
+  {
+    "id": 71,
+    "word_id": "N3-19",
+    "start": 1115.82,
+    "end": 1131.76,
+    "jp": "【N3-19】 <ruby>不完全<rt>ふかんぜん</rt></ruby> ② [名・ナ形] 不完全，不彻底，不完善\n△<ruby>閉鎖<rt>へいさ</rt></ruby>が<ruby>不完全<rt>ふかんぜん</rt></ruby>な<ruby>状態<rt>じょうたい</rt></ruby>で<ruby>破裂<rt>はれつ</rt></ruby>した。/ 在闭锁不完全的状态下发生了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 72,
+    "word_id": "N3-20",
+    "start": 1131.76,
+    "end": 1148.04,
+    "jp": "【N3-20】 <ruby>及<rt>およ</rt></ruby>ぶ ⓪ [自動1] 波及，达到，涉及\n△<ruby>破裂<rt>はれつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていた<ruby>隊員<rt>たいいん</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んだとしています。/ 认定爆裂的冲击波及到了车内乘员。",
+    "cn": ""
+  }
+]
