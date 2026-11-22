@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "word_id": "N3-1",
+    "start": 0.2,
+    "end": 18.71,
+    "jp": "【N3-1】 <ruby>演習場<rt>えんしゅうじょう</rt></ruby> ⓪ [名] 演习场，训练场\n△<ruby>大分県<rt>おおいたけん</rt></ruby>にある<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>の<ruby>演習場<rt>えんしゅうじょう</rt></ruby>で<ruby>訓練<rt>くんれん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う。/ 在位于大分县的陆上自卫队演习场进行训练。",
+    "cn": ""
+  },
+  {
+    "id": 2,
+    "word_id": "N3-2",
+    "start": 18.71,
+    "end": 34.55,
+    "jp": "【N3-2】 <ruby>射撃<rt>しゃげき</rt></ruby> ⓪ [名・他動3] 射击\n△<ruby>射撃訓練中<rt>しゃげきくんれんちゅう</rt></ruby>の<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた。/ 正在进行射击训练的坦克内部发生了事故。",
+    "cn": ""
+  },
+  {
+    "id": 3,
+    "word_id": "N3-3",
+    "start": 34.55,
+    "end": 48.26,
+    "jp": "【N3-3】 <ruby>砲弾<rt>ほうだん</rt></ruby> ⓪ [名] 炮弹\n△<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>破裂<rt>はれつ</rt></ruby>した。/ 炮弹在坦克内部发生了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 4,
+    "word_id": "N3-4",
+    "start": 48.26,
+    "end": 64.1,
+    "jp": "【N3-4】 <ruby>破裂<rt>はれつ</rt></ruby> ⓪ [名・自動3] 破裂，爆裂，炸裂\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>して<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>破裂<rt>はれつ</rt></ruby>した。/ 接触到高温异物后导致炮弹破裂。",
+    "cn": ""
+  },
+  {
+    "id": 5,
+    "word_id": "N3-5",
+    "start": 64.1,
+    "end": 80.78,
+    "jp": "【N3-5】 <ruby>所属<rt>しょぞく</rt></ruby> ⓪ [名・自動3] 所属，归属\n△<ruby>西部方面戦車隊<rt>せいぶほうめんせんしゃたい</rt></ruby>の<ruby>所属<rt>しょぞく</rt></ruby>の<ruby>隊員<rt>たいいん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていた。/ 隶属于西部方面坦克队的队员当时正在车内。",
+    "cn": ""
+  },
+  {
+    "id": 6,
+    "word_id": "N3-6",
+    "start": 80.78,
+    "end": 98.21,
+    "jp": "【N3-6】 <ruby>幕僚長<rt>ばくりょうちょう</rt></ruby> ③ [名] 幕僚长（自卫队最高军事长官）\n△<ruby>陸上自衛隊<rt>りくじょうじえいたい</rt></ruby>トップの<ruby>陸上幕僚長<rt>りくじょうばくりょうちょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>した。/ 陆上自卫队最高长官陆上幕僚长进行了通报。",
+    "cn": ""
+  },
+  {
+    "id": 7,
+    "word_id": "N3-7",
+    "start": 98.21,
+    "end": 114.49,
+    "jp": "【N3-7】 <ruby>公表<rt>こうひょう</rt></ruby> ⓪ [名・他動3] 公布，公开发表\n△<ruby>事故<rt>じこ</rt></ruby>について<ruby>今日<rt>きょう</rt></ruby>、<ruby>調査結果<rt>ちょうさけっか</rt></ruby>を<ruby>公表<rt>こうひょう</rt></ruby>しました。/ 今天公布了关于此次事故的调查结果。",
+    "cn": ""
+  },
+  {
+    "id": 8,
+    "word_id": "N3-8",
+    "start": 114.49,
+    "end": 129.16,
+    "jp": "【N3-8】 <ruby>装填<rt>そうてん</rt></ruby> ⓪ [名・他動3] 装填（子弹、炮弹等）\n△この<ruby>戦車<rt>せんしゃ</rt></ruby>の<ruby>砲弾<rt>ほうだん</rt></ruby>は<ruby>自動<rt>じどう</rt></ruby>で<ruby>装填<rt>そうてん</rt></ruby>される。/ 这种坦克的炮弹是自动装填的。",
+    "cn": ""
+  },
+  {
+    "id": 9,
+    "word_id": "N3-9",
+    "start": 129.16,
+    "end": 144.57,
+    "jp": "【N3-9】 <ruby>仕組<rt>しく</rt></ruby>み ⓪ [名] 构造，机制，原理\n△<ruby>砲弾<rt>ほうだん</rt></ruby>が<ruby>自動<rt>じどう</rt></ruby>で<ruby>装填<rt>そうてん</rt></ruby>される<ruby>仕組<rt>しく</rt></ruby>みになっている。/ 采用炮弹自动装填的构造机制。",
+    "cn": ""
+  },
+  {
+    "id": 10,
+    "word_id": "N3-10",
+    "start": 144.57,
+    "end": 160.24,
+    "jp": "【N3-10】 <ruby>異常<rt>いじょう</rt></ruby> ⓪ [名・ナ形] 异常，反常\n△<ruby>当時<rt>とうじ</rt></ruby>、3<ruby>発目<rt>ぱつめ</rt></ruby>まで<ruby>異常<rt>いじょう</rt></ruby>なく<ruby>射撃<rt>しゃげき</rt></ruby>しました。/ 当时直到第 3 发都毫无异常地完成了射击。",
+    "cn": ""
+  },
+  {
+    "id": 11,
+    "word_id": "N3-11",
+    "start": 160.24,
+    "end": 177.0,
+    "jp": "【N3-11】 <ruby>装着<rt>そうちゃく</rt></ruby> ⓪ [名・他動3] 安装，装配，佩戴\n△3<ruby>発目<rt>ぱつめ</rt></ruby>の<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>装着<rt>そうちゃく</rt></ruby>されていたゴム<ruby>製<rt>せい</rt></ruby>の<ruby>部品<rt>ぶひん</rt></ruby> / 安装在第 3 发炮弹上的橡胶制零件",
+    "cn": ""
+  },
+  {
+    "id": 12,
+    "word_id": "N3-12",
+    "start": 177.0,
+    "end": 193.37,
+    "jp": "【N3-12】 <ruby>異物<rt>いぶつ</rt></ruby> ① [名] 异物，杂质\n△<ruby>部品<rt>ぶひん</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>装填<rt>そうてん</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>異物<rt>いぶつ</rt></ruby>として<ruby>残<rt>のこ</rt></ruby>った。/ 零件的一部分作为异物残留在装填部位。",
+    "cn": ""
+  },
+  {
+    "id": 13,
+    "word_id": "N3-13",
+    "start": 193.37,
+    "end": 209.5,
+    "jp": "【N3-13】 <ruby>高温<rt>こうおん</rt></ruby> ⓪ [名] 高温\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>次<rt>つぎ</rt></ruby>に<ruby>装填<rt>そうてん</rt></ruby>された<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>した。/ 高温异物接触到了随后装填进去的炮弹。",
+    "cn": ""
+  },
+  {
+    "id": 14,
+    "word_id": "N3-14",
+    "start": 209.5,
+    "end": 225.54,
+    "jp": "【N3-14】 <ruby>塗装<rt>とそう</rt></ruby> ⓪ [名・他動3] 涂装，喷漆，涂层\n△4<ruby>発目<rt>はつめ</rt></ruby>の<ruby>塗装<rt>とそう</rt></ruby>が<ruby>剥<rt>は</rt></ruby>がれた<ruby>部分<rt>ぶぶん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>した。/ 接触到了第 4 发炮弹涂层剥落的部分。",
+    "cn": ""
+  },
+  {
+    "id": 15,
+    "word_id": "N3-15",
+    "start": 225.54,
+    "end": 238.36,
+    "jp": "【N3-15】 <ruby>剥<rt>は</rt></ruby>がれる ③ [自動2] 剥落，脱落，掉皮\n△<ruby>表面<rt>ひょうめん</rt></ruby>の<ruby>塗装<rt>とそう</rt></ruby>が<ruby>剥<rt>は</rt></ruby>がれる。/ 表面的涂层剥落。",
+    "cn": ""
+  },
+  {
+    "id": 16,
+    "word_id": "N3-16",
+    "start": 238.36,
+    "end": 253.84,
+    "jp": "【N3-16】 <ruby>接触<rt>せっしょく</rt></ruby> ⓪ [名・自他動3] 接触，触碰\n△<ruby>高温<rt>こうおん</rt></ruby>の<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>砲弾<rt>ほうだん</rt></ruby>に<ruby>接触<rt>せっしょく</rt></ruby>して<ruby>破裂<rt>はれつ</rt></ruby>した。/ 高温异物接触炮弹后引发了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 17,
+    "word_id": "N3-17",
+    "start": 253.84,
+    "end": 269.42,
+    "jp": "【N3-17】 ずれる ⓪ [自動2] 偏离，错位，移位\n△<ruby>異物<rt>いぶつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>砲弾<rt>ほうだん</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>がずれた。/ 受异物影响，炮弹的位置发生了偏移。",
+    "cn": ""
+  },
+  {
+    "id": 18,
+    "word_id": "N3-18",
+    "start": 269.42,
+    "end": 284.01,
+    "jp": "【N3-18】 <ruby>閉鎖<rt>へいさ</rt></ruby> ⓪ [名・自他動3] 关闭，封闭，闭锁\n△<ruby>装填場所<rt>そうてんばしょ</rt></ruby>の<ruby>閉鎖<rt>へいさ</rt></ruby>が<ruby>不完全<rt>ふかんぜん</rt></ruby>となった。/ 导致装填部位的闭锁不完全。",
+    "cn": ""
+  },
+  {
+    "id": 19,
+    "word_id": "N3-19",
+    "start": 284.01,
+    "end": 299.95,
+    "jp": "【N3-19】 <ruby>不完全<rt>ふかんぜん</rt></ruby> ② [名・ナ形] 不完全，不彻底，不完善\n△<ruby>閉鎖<rt>へいさ</rt></ruby>が<ruby>不完全<rt>ふかんぜん</rt></ruby>な<ruby>状態<rt>じょうたい</rt></ruby>で<ruby>破裂<rt>はれつ</rt></ruby>した。/ 在闭锁不完全的状态下发生了爆裂。",
+    "cn": ""
+  },
+  {
+    "id": 20,
+    "word_id": "N3-20",
+    "start": 299.95,
+    "end": 316.23,
+    "jp": "【N3-20】 <ruby>及<rt>およ</rt></ruby>ぶ ⓪ [自動1] 波及，达到，涉及\n△<ruby>破裂<rt>はれつ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていた<ruby>隊員<rt>たいいん</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んだとしています。/ 认定爆裂的冲击波及到了车内乘员。",
+    "cn": ""
+  }
+]

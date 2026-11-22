@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "word_id": "N1-1",
+    "start": 0.2,
+    "end": 16.59,
+    "jp": "【N1-1】 <ruby>開発<rt>かいはつ</rt></ruby> ⓪ [名・他動3] 开发，研制\n△アメリカのAI<ruby>開発企業<rt>かいはつきぎょう</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しいモデルを<ruby>発表<rt>はっぴょう</rt></ruby>した。/ 美国的 AI 开发企业发布了新模型。",
+    "cn": ""
+  },
+  {
+    "id": 2,
+    "word_id": "N1-2",
+    "start": 16.59,
+    "end": 29.97,
+    "jp": "【N1-2】 <ruby>企業<rt>きぎょう</rt></ruby> ① [名] 企业，公司\n△<ruby>大手<rt>おおて</rt></ruby>テクノロジー<ruby>企業<rt>きぎょう</rt></ruby>と<ruby>提携<rt>ていけい</rt></ruby>する。/ 与大型科技企业合作。",
+    "cn": ""
+  },
+  {
+    "id": 3,
+    "word_id": "N1-3",
+    "start": 29.97,
+    "end": 48.69,
+    "jp": "【N1-3】 <ruby>上場<rt>じょうじょう</rt></ruby> ⓪ [名・自他動3] （股票）上市，挂牌交易\n△アンソロピックは19<ruby>日<rt>にち</rt></ruby>にナスダック<ruby>市場<rt>しじょう</rt></ruby>に<ruby>上場<rt>じょうじょう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。/ Anthropic 预计将于 19 日在纳斯达克市场上市。",
+    "cn": ""
+  },
+  {
+    "id": 4,
+    "word_id": "N1-4",
+    "start": 48.69,
+    "end": 64.77,
+    "jp": "【N1-4】 <ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す ③ [他動1] 出售，发售，发行\n△<ruby>上場<rt>じょうじょう</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す<ruby>株式<rt>かぶしき</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす。/ 增加上市时公开发售的股票数量。",
+    "cn": ""
+  },
+  {
+    "id": 5,
+    "word_id": "N1-5",
+    "start": 64.77,
+    "end": 80.5,
+    "jp": "【N1-5】 <ruby>株式<rt>かぶしき</rt></ruby> ⓪ [名] 股份，股票\n△<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す<ruby>株式数<rt>かぶしきすう</rt></ruby>を9<ruby>億<rt>おく</rt></ruby>8000<ruby>万<rt>まん</rt></ruby><ruby>株<rt>かぶ</rt></ruby>とする。/ 将发售的股票数量定为 9.8 亿股。",
+    "cn": ""
+  },
+  {
+    "id": 6,
+    "word_id": "N1-6",
+    "start": 80.5,
+    "end": 97.97,
+    "jp": "【N1-6】 <ruby>公開価格<rt>こうかいかかく</rt></ruby> ⑤ [名] 发行价，公开价格\n△<ruby>一株<rt>ひとかぶ</rt></ruby>あたりの<ruby>公開価格<rt>こうかいかかく</rt></ruby>を83ドルに<ruby>設定<rt>せってい</rt></ruby>した。/ 将每股发行价设定为 83 美元。",
+    "cn": ""
+  },
+  {
+    "id": 7,
+    "word_id": "N1-7",
+    "start": 97.97,
+    "end": 114.92,
+    "jp": "【N1-7】 <ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げる ④ [他動2] 提高，上调（价格等）\n△<ruby>株式<rt>かぶしき</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすとともに、<ruby>公開価格<rt>こうかいかかく</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げる。/ 在增加股票数量的同时，上调发行价格。",
+    "cn": ""
+  },
+  {
+    "id": 8,
+    "word_id": "N1-8",
+    "start": 114.92,
+    "end": 132.76,
+    "jp": "【N1-8】 <ruby>調達<rt>ちょうたつ</rt></ruby> ⓪ [名・他動3] 筹措（资金），筹集，采购\n△<ruby>調達額<rt>ちょうたつがく</rt></ruby>は<ruby>日本円<rt>にほんえん</rt></ruby>にしておよそ13<ruby>兆<rt>ちょう</rt></ruby><ruby>円<rt>えん</rt></ruby>にのぼる。/ 融资额折合日元高达约 13 万亿日元。",
+    "cn": ""
+  },
+  {
+    "id": 9,
+    "word_id": "N1-9",
+    "start": 132.76,
+    "end": 150.04,
+    "jp": "【N1-9】 <ruby>上<rt>のぼ</rt></ruby>る ⓪ [自動1] 达到（很大数量或金额）\n△<ruby>増資<rt>ぞうし</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせるとおよそ17<ruby>兆<rt>ちょう</rt></ruby><ruby>円<rt>えん</rt></ruby>にのぼることになります。/ 加上增资部分，总额将达到约 17 万亿日元。",
+    "cn": ""
+  },
+  {
+    "id": 10,
+    "word_id": "N1-10",
+    "start": 150.04,
+    "end": 165.57,
+    "jp": "【N1-10】 <ruby>手<rt>て</rt></ruby>がける ③ [他動2] 从事，经手，经营\n△<ruby>宇宙開発<rt>うちゅうかいはつ</rt></ruby>やAI<ruby>事業<rt>じぎょう</rt></ruby>などを<ruby>手<rt>て</rt></ruby>がける。/ 从事航天开发及 AI 业务等。",
+    "cn": ""
+  },
+  {
+    "id": 11,
+    "word_id": "N1-11",
+    "start": 165.57,
+    "end": 182.73,
+    "jp": "【N1-11】 <ruby>匹敵<rt>ひってき</rt></ruby> ⓪ [名・自動3] 匹敌，比得上，不相上下\n△<ruby>今年<rt>ことし</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>に<ruby>上場<rt>じょうじょう</rt></ruby>した<ruby>際<rt>さい</rt></ruby>の<ruby>調達額<rt>ちょうたつがく</rt></ruby>に<ruby>匹敵<rt>ひってき</rt></ruby>する。/ 与今年 6 月上市时的融资额相当。",
+    "cn": ""
+  },
+  {
+    "id": 12,
+    "word_id": "N1-12",
+    "start": 182.73,
+    "end": 199.23,
+    "jp": "【N1-12】 <ruby>規模<rt>きぼ</rt></ruby> ① [名] 规模\n△<ruby>新規上場<rt>しんきじょうじょう</rt></ruby>による<ruby>調達額<rt>ちょうたつがく</rt></ruby>では<ruby>過去最大規模<rt>かこさいだいきぼ</rt></ruby>になります。/ 在新股上市融资额中创下历史最大规模。",
+    "cn": ""
+  },
+  {
+    "id": 13,
+    "word_id": "N1-13",
+    "start": 199.23,
+    "end": 215.72,
+    "jp": "【N1-13】 <ruby>設定<rt>せってい</rt></ruby> ⓪ [名・他動3] 设定，制定\n△<ruby>公開価格<rt>こうかいかかく</rt></ruby>を83ドルに<ruby>設定<rt>せってい</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。/ 宣布将发行价设定为 83 美元。",
+    "cn": ""
+  },
+  {
+    "id": 14,
+    "word_id": "N1-14",
+    "start": 215.72,
+    "end": 231.94,
+    "jp": "【N1-14】 <ruby>新規<rt>しんき</rt></ruby> ① [名・ナ形] 新，首次，新近\n△<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>新規上場<rt>しんきじょうじょう</rt></ruby>による<ruby>資金調達<rt>しきんちょうたつ</rt></ruby> / 企业通过首次公开募股进行的资金筹集",
+    "cn": ""
+  },
+  {
+    "id": 15,
+    "word_id": "N1-15",
+    "start": 231.94,
+    "end": 246.8,
+    "jp": "【N1-15】 <ruby>大手<rt>おおて</rt></ruby> ⓪ [名] 大企业，大型公司，巨头\n△<ruby>大手<rt>おおて</rt></ruby>テクノロジー<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>出資<rt>しゅっし</rt></ruby>する。/ 大型科技巨头进行出资。",
+    "cn": ""
+  },
+  {
+    "id": 16,
+    "word_id": "N1-16",
+    "start": 246.8,
+    "end": 263.44,
+    "jp": "【N1-16】 <ruby>引き受け先<rt>ひきうけさき</rt></ruby> ⓪ [名] 承接方，认购方\n△<ruby>大手企業<rt>おおてきぎょう</rt></ruby>などを<ruby>引<rt>ひ</rt></ruby>き<ruby>受<rt>う</rt></ruby>け<ruby>先<rt>さき</rt></ruby>とした<ruby>増資<rt>ぞうし</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う。/ 进行以大型企业等为认购方的增资。",
+    "cn": ""
+  },
+  {
+    "id": 17,
+    "word_id": "N1-17",
+    "start": 263.44,
+    "end": 277.6,
+    "jp": "【N1-17】 <ruby>増資<rt>ぞうし</rt></ruby> ⓪ [名・自他動3] 增资，增加资本\n△<ruby>増資<rt>ぞうし</rt></ruby>による<ruby>調達額<rt>ちょうたつがく</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせる。/ 加上通过增资筹集到的金额。",
+    "cn": ""
+  },
+  {
+    "id": 18,
+    "word_id": "N1-18",
+    "start": 277.6,
+    "end": 293.33,
+    "jp": "【N1-18】 <ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby> ⑤ [名] 中期选举\n△アメリカでは<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。/ 美国在本月举行了中期选举。",
+    "cn": ""
+  },
+  {
+    "id": 19,
+    "word_id": "N1-19",
+    "start": 293.33,
+    "end": 310.2,
+    "jp": "【N1-19】 <ruby>大勝<rt>たいしょう</rt></ruby> ⓪ [名・自動3] 大胜，压倒性胜利\n△<ruby>中間選挙<rt>ちゅうかんせんきょ</rt></ruby>で<ruby>民主党<rt>みんしゅとう</rt></ruby>が<ruby>大勝<rt>たいしょう</rt></ruby>したことを<ruby>受<rt>う</rt></ruby>けた。/ 受民主党在中期选举中大获全胜的影响。",
+    "cn": ""
+  },
+  {
+    "id": 20,
+    "word_id": "N1-20",
+    "start": 310.2,
+    "end": 325.83,
+    "jp": "【N1-20】 <ruby>規制<rt>きせい</rt></ruby> ⓪ [名・他動3] 限制，管制，规制\n△AIやデータセンターへの<ruby>規制<rt>きせい</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まる。/ 针对 AI 与数据中心的监管力度加强。",
+    "cn": ""
+  },
+  {
+    "id": 21,
+    "word_id": "N1-21",
+    "start": 325.83,
+    "end": 341.82,
+    "jp": "【N1-21】 <ruby>警戒感<rt>けいかいかん</rt></ruby> ③ [名] 警惕感，戒备感\n△<ruby>規制<rt>きせい</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まることへの<ruby>警戒感<rt>けいかいかん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。/ 对监管收紧的警惕感正在上升。",
+    "cn": ""
+  },
+  {
+    "id": 22,
+    "word_id": "N1-22",
+    "start": 341.82,
+    "end": 357.59,
+    "jp": "【N1-22】 <ruby>安全性<rt>あんぜんせい</rt></ruby> ⓪ [名] 安全性\n△AIの<ruby>安全性<rt>あんぜんせい</rt></ruby>をめぐる<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いている。/ 围绕 AI 安全性的讨论仍在持续。",
+    "cn": ""
+  },
+  {
+    "id": 23,
+    "word_id": "N1-23",
+    "start": 357.59,
+    "end": 373.48,
+    "jp": "【N1-23】 <ruby>懸念<rt>けねん</rt></ruby> ① [名・他動3] 担忧，顾虑，挂念\n△AIの<ruby>安全性<rt>あんぜんせい</rt></ruby>をめぐる<ruby>懸念<rt>けねん</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>まっています。/ 围绕 AI 安全性的担忧也日益加剧。",
+    "cn": ""
+  },
+  {
+    "id": 24,
+    "word_id": "N1-24",
+    "start": 373.48,
+    "end": 389.73,
+    "jp": "【N1-24】 <ruby>募集<rt>ぼしゅう</rt></ruby> ⓪ [名・他動3] 募集，招募，认购\n△<ruby>株式<rt>かぶしき</rt></ruby>には<ruby>募集<rt>ぼしゅう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>上回<rt>うわまわ</rt></ruby>る<ruby>注文<rt>ちゅうもん</rt></ruby>があった。/ 股票获得了远超募集额度的认购订单。",
+    "cn": ""
+  },
+  {
+    "id": 25,
+    "word_id": "N1-25",
+    "start": 389.73,
+    "end": 404.71,
+    "jp": "【N1-25】 <ruby>上回<rt>うわまわ</rt></ruby>る ④ [他動1] 超过，超出，高于\n△<ruby>予想<rt>よそう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>上回<rt>うわまわ</rt></ruby>る<ruby>注文<rt>ちゅうもん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まった。/ 汇集了远超预期的订单。",
+    "cn": ""
+  },
+  {
+    "id": 26,
+    "word_id": "N1-26",
+    "start": 404.71,
+    "end": 419.07,
+    "jp": "【N1-26】 <ruby>需要<rt>じゅよう</rt></ruby> ⓪ [名] 需求\n△<ruby>投資家<rt>とうしか</rt></ruby>からの<ruby>強<rt>つよ</rt></ruby>い<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>された。/ 展现出了来自投资者的强劲需求。",
+    "cn": ""
+  }
+]
