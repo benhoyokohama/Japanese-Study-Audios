@@ -3,3 +3,9 @@ raw_books/
 temp_tts/
 __pycache__/
 .DS_Store
+vocab_bank/audio/
+vocab_bank/audio_nhk1119_v2/
+vocab_bank/audio_nhk1211/
+vocab_bank/tatoeba_audio/
+normalized/
+
